@@ -1,0 +1,16 @@
+Selected by held-out F1: Random Forest
+
+              precision    recall  f1-score   support
+
+           0       0.79      0.84      0.81       130
+           1       0.50      0.42      0.46        50
+
+    accuracy                           0.72       180
+   macro avg       0.64      0.63      0.63       180
+weighted avg       0.71      0.72      0.71       180
+
+Confusion matrix:
+[[109  21]
+ [ 29  21]]
+
+Synthetic dataset only; metrics are not evidence of real-world validity.

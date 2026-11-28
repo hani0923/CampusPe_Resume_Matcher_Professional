@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1
+Random Forest,0.7222,0.5,0.42,0.4565
+Logistic Regression,0.6444,0.3939,0.52,0.4483
+Linear SVM,0.6389,0.3729,0.44,0.4037
+Majority baseline,0.7222,0.0,0.0,0.0
